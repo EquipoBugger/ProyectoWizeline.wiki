@@ -25,10 +25,7 @@ Delivery Manager ( Hugo Palomares )
 
 **Propósito del proyecto**
 
-**Necesidad del proyecto**
-Wizeline necesita facilitar y eficientizar su proceso de evaluación del idioma inglés para garantizar que sus empleados cuenten con la capacidad de interactuar con los clientes en los proyectos de desarrollo de software, de esta manera 
-
-**Beneficios hacia Wizeline**
+**Propuesta de solución**
 
 Es necesario desarrollar una herramienta en línea que permita a los usuarios de la empresa de Wizeline grabar videos respondiendo a ejercicios, preguntas o algún otro tema en inglés para así poder evaluar el nivel que tienen en el lenguaje. El video puede ser grabado directamente en línea en la página web o subirlo como archivo desde el dispositivo para almacenarlo en un servidor en la nube. De igual manera se genera y almacena un transcript del video para después realizar la evaluación del empleado. Los requisitos del video se pueden definir con los ejercicios o preguntas que se realicen al usuario, los cuales servirán para evaluar el nivel de inglés tomando en cuenta aspectos como la comprensión, dicción, entre otros.
 
